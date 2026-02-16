@@ -4,7 +4,7 @@ A responsive and interactive data science web application built using Python and
 ### 🔗 [Click Here to Play the Game](https://murtaza8-bit.github.io/FruitMatch-Memory-Game/)
 ---
 
-## 🚀 Features
+## ✨ Features
 - **Technical Momentum Indicators:** Live calculation and dedicated visual charts for **Relative Strength Index (RSI)** and **Moving Average Convergence/Divergence (MACD)** to help identify overbought/oversold conditions and trend directions.
 - **Downloadable Forecast Data:** Easily export future price predictions via the dedicated **"Download Forecast CSV"** button for offline analysis or record-keeping.
 - **Customizable Configuration:** A dedicated sidebar to select cryptocurrency assets (e.g., BTC-USD) and adjust both historical context and future forecast periods via interactive sliders.
