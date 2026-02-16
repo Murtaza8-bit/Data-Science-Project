@@ -1,7 +1,7 @@
 # 🚀 Crypto Price Predictor
 
 A responsive and interactive data science web application built using Python and Streamlit. It forecasts top cryptocurrencies using linear regression and momentum indicators, allowing users to analyze market trends and future price action.
-### 🔗 [Click Here to Play the Game](https://murtaza8-bit.github.io/FruitMatch-Memory-Game/)
+### 🔗 [Click Here to Launch the Predictor](https://crypto-price-forecast.streamlit.app/)
 ---
 
 ## ✨ Features
